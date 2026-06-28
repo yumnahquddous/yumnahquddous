@@ -1,6 +1,8 @@
-# 💫 About Me:
-🔭 I’m currently working and learning more about AI and Machine Learning
+# Hi theree
+I'm Yumnah, an AI undergradute, working on different projects every once in a while, learning about different tech in different mind zones.
 
+# 💫 About Me:
+🔭 I’m currently working on and learning more about AI and Machine Learning
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/yumnahquddous) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:yumnahquddous@gmail.com) 
